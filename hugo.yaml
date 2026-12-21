@@ -1,4 +1,4 @@
-baseURL: "https://example.pages.dev/"   # Cloudflare では -b $CF_PAGES_URL で上書き
+baseURL: "https://syoukinkubi-blog.syoukinmagmag.workers.dev/"
 locale: ja
 defaultContentLanguage: ja
 title: My Blog
