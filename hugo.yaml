@@ -1,0 +1,21 @@
+baseURL: "https://example.pages.dev/"   # Cloudflare では -b $CF_PAGES_URL で上書き
+locale: ja
+defaultContentLanguage: ja
+title: My Blog
+theme: PaperMod
+hasCJKLanguage: true   # 日本語の文字数・要約を正しく扱う
+
+params:
+  ShowReadingTime: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  defaultTheme: auto
+
+menu:
+  main:
+    - name: 記事一覧
+      url: /posts/
+      weight: 10
+    - name: タグ
+      url: /tags/
+      weight: 20
